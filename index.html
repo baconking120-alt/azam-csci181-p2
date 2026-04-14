@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <h2>Projects</h2>
+
+    <!-- chips -->
+    <div class="chips">
+      <button class="chip is-active" data-filter="all">All</button>
+      <button class="chip" data-filter="ai">AI</button>
+      <button class="chip" data-filter="weather">Weather</button>
+      <button class="chip" data-filter="tv">TV</button>
+      <button class="chip" data-filter="games">Games</button>
+      <button class="chip" data-filter="notes">Notes</button>
+      <button class="chip" data-filter="language">Language</button>
+    </div>
+
+    <!-- projects -->
+    <ul class="project-list">
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="ai">
+            <img src="images/ai.jpg" alt="AI" />
+            <h3>ChatMind</h3>
+            <p>AI tool that helps answer questions and summarize text.</p>
+            <span>AI</span>
+          </a>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="weather">
+            <img src="images/weather.jpg" alt="Weather" />
+            <h3>WeatherNow</h3>
+            <p>Shows current weather and forecasts for different cities.</p>
+            <span>Weather</span>
+          </a>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="tv">
+            <img src="images/tv.jpg" alt="TV" />
+            <h3>StreamHub</h3>
+            <p>Simple app to browse and track shows and movies.</p>
+            <span>TV</span>
+          </a>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="games">
+            <img src="images/games.jpg" alt="Games" />
+            <h3>DreamForge</h3>
+            <p>A game for gambling and betting.</p>
+            <span>Games</span>
+          </a>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="notes">
+            <img src="images/notes.jpg" alt="Notes" />
+            <h3>QuickNotes</h3>
+            <p>App for writing and saving quick notes.</p>
+            <span>Notes</span>
+          </a>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <a class="project-card" href="#" data-category="language">
+            <img src="images/language.jpg" alt="Language" />
+            <h3>LinguaFlow</h3>
+            <p>Helps users learn new languages with simple lessons.</p>
+            <span>Language</span>
+          </a>
+        </article>
+      </li>
+    </ul>
+
+    <script src="chipfilters.js"></script>
+  </body>
+</html>
