@@ -7,6 +7,7 @@ body {
   margin-bottom: 15px;
 }
 
+/* chip buttons */
 .chip {
   padding: 8px 12px;
   border: none;
@@ -16,11 +17,13 @@ body {
   margin-right: 5px;
 }
 
-.chip.two {
+/* active chip */
+.chip.is-active {
   background: black;
   color: white;
 }
 
+/* project grid */
 .project-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -29,6 +32,7 @@ body {
   padding: 0;
 }
 
+/* project cards */
 .project-card {
   display: block;
   border: 1px solid #ccc;
@@ -38,17 +42,14 @@ body {
   border-radius: 8px;
 }
 
-.project-card img {
-  width: 100%;
-  height: auto;
-}
-
-.project-card:hover {
-  background: #f2f2f2;
-}
-
+/* images */
 .project-card img {
   width: 100%;
   height: 180px;
   object-fit: cover;
+}
+
+/* hover effect */
+.project-card:hover {
+  background: #f2f2f2;
 }
